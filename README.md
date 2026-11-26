@@ -102,10 +102,11 @@ Spectral rulesets for the provider's contracts.
 
 - [DomainGuard (Ingenious AI) API Rules](https://apis.io/rules/domainguard-getingeniousai-com/domainguard-getingeniousai-com-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [DomainGuard (Ingenious AI) Authentication](https://apis.io/security/domainguard-getingeniousai-com/domainguard-getingeniousai-com-authentication/)
 - [DomainGuard (Ingenious AI) Domain Security](https://apis.io/security/domainguard-getingeniousai-com/domainguard-getingeniousai-com-domain-security/)
 - [DomainGuard (Ingenious AI) Vulnerability Disclosure](https://apis.io/security/domainguard-getingeniousai-com/domainguard-getingeniousai-com-vulnerability-disclosure/)
 
@@ -130,18 +131,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.8** — developing · rubric 0.27.0 · scored 2026-11-17
+**Kin Score 49.5** — developing · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 39.3 |
+| Discoverability | 67.9 |
+| Contract quality | 43.6 |
 | Contract governance | 79.1 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 16.7 |
-| Access clarity | 73.2 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 35.0 |
+| Access clarity | 59.1 |
 
-**Agent readiness 29.8** — agent-ready
+**Agent readiness 35.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -149,13 +150,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | — |
+| Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -168,7 +169,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/domainguard-getingeniousai-com/](https://apis.io/providers/domainguard-getingeniousai-com/).
 
